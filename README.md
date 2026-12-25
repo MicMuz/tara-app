@@ -46,6 +46,7 @@ Read in order when implementing:
 6. **[06 — API Contract & Payments/Escrow](docs/06-API-AND-PAYMENTS.md)** — REST/RPC endpoints, state machines, idempotency, webhooks, PH payment rails (GCash, Maya, QR Ph, cards) + Stripe adapter.
 7. **[07 — Architecture, Trust & Security](docs/07-ARCHITECTURE-AND-SECURITY.md)** — Recommended tech stack, KYC/verification tiers, anti-scam controls, privacy/location rules, observability.
 8. **[08 — Implementation Plan & Agent Tickets](docs/08-IMPLEMENTATION-PLAN.md)** — Monorepo folder layout, milestones, acceptance criteria, and ordered build tickets for an autonomous implementation agent.
+9. **[09 — Transport Service Bidding](docs/09-TRANSPORT-BIDDING.md)** — Reverse-auction van/shuttle bidding for outings (Host opens request → Verified Transport Providers bid → Winning bid auto-splits per seat & locks in escrow).
 
 ---
 
