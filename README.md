@@ -48,6 +48,7 @@ Read in order when implementing:
 8. **[08 — Implementation Plan & Agent Tickets](docs/08-IMPLEMENTATION-PLAN.md)** — Monorepo folder layout, milestones, acceptance criteria, and ordered build tickets for an autonomous implementation agent.
 9. **[09 — Transport Service Bidding](docs/09-TRANSPORT-BIDDING.md)** — Reverse-auction van/shuttle bidding for outings (Host opens request → Verified Transport Providers bid → Winning bid auto-splits per seat & locks in escrow).
 10. **[10 — Legal, Compliance & Solo-Founder Dispute Playbook](docs/10-LEGAL-AND-DISPUTE-PLAYBOOK.md)** — PH checklist (BSP, LTFRB, RA 10173, DTI/SEC/BIR), objective auto-release & dispute matrix, and no-team solo-founder operating guide.
+11. **[11 — Phase 1: Zero-Money "Anti-KJ" MVP](docs/11-PHASE-1-ZERO-MONEY-MVP.md)** — Recommended solo-founder Day 1 launch: free RSVP + mutual QR/GPS check-in + **Anti-KJ Reliability Score** + safe 1-on-1 scheduled date mode (before flipping on Phase 2 Escrow & Transport Bidding).
 
 ---
 
