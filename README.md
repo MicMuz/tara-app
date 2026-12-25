@@ -25,7 +25,7 @@ Tara puts **AI behind the scenes** (to draft itineraries, estimate fares, flag s
 
 | Decision | Choice |
 | :--- | :--- |
-| **Brand Name** | **Tara** (Filipino for *"Come on / Let's go!"*) |
+| **Brand Name** | **Tara** (Filipino for *"Come on / Let's go!"*) — *global working alias (aka): **CrewHop*** |
 | **Scope** | Universal IRL outings — Hiking, Fun Runs, Beach/Road Trips, Nightlife/Bar Hops, Food/Café Crawls, Sports, Concerts/Events, Custom |
 | **Who can create?** | **Anyone** (casual/DIY friends, solo hosts, or pro/verified organizers) |
 | **Payments** | **Full in-app checkout & escrow** (auto-hold, release after check-in, auto-refund if minimum headcount isn't met) |
